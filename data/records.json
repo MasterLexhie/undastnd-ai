@@ -1,0 +1,480 @@
+[
+  {
+    "id": "ff3c710c-a9f9-4c66-a36e-32a12c6b176d",
+    "createdAt": "2026-12-17T15:13:27.841Z",
+    "updatedAt": "2026-12-17T15:13:27.841Z",
+    "status": "escalated",
+    "input": {
+      "id": "ff3c710c-a9f9-4c66-a36e-32a12c6b176d",
+      "text": "Every time I try to export my dashboard to CSV it spins for about a minute and then fails with 'Request timed out (504)'. This has happened 5 times today with reports over ~10k rows. We have a board meeting tomorrow and I really need this working."
+    },
+    "triage": {
+      "category": "bug",
+      "urgency": "high",
+      "sentiment": "frustrated",
+      "summary": "The user experiences a 504 request timeout error every time they attempt to export dashboards over 10k rows to CSV, impacting an urgent board meeting preparation.",
+      "nextStep": "Investigate export performance bottlenecks for large datasets exceeding 10k rows and provide a workaround or fix for the CSV export feature.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "escalate_to_human",
+      "reason": "The user experiences a 504 request timeout error every time they attempt to export dashboards over 10k rows to CSV, impacting an urgent board meeting preparation.",
+      "metadata": {
+        "id": "ff3c710c-a9f9-4c66-a36e-32a12c6b176d",
+        "text": "Every time I try to export my dashboard to CSV it spins for about a minute and then fails with 'Request timed out (504)'. This has happened 5 times today with reports over ~10k rows. We have a board meeting tomorrow and I really need this working.",
+        "category": "bug",
+        "urgency": "high",
+        "sentiment": "frustrated",
+        "summary": "The user experiences a 504 request timeout error every time they attempt to export dashboards over 10k rows to CSV, impacting an urgent board meeting preparation.",
+        "nextStep": "Investigate export performance bottlenecks for large datasets exceeding 10k rows and provide a workaround or fix for the CSV export feature.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "escalate_to_human",
+      "executedAt": "2026-12-17T15:13:27.840Z",
+      "outputMessage": "URGENT (HIGH | bug): The user experiences a 504 request timeout error every time they attempt to export dashboards over 10k rows to CSV, impacting an urgent board meeting preparation.. Recommended next step: Investigate export performance bottlenecks for large datasets exceeding 10k rows and provide a workaround or fix for the CSV export feature..",
+      "assignedQueue": "human-escalation"
+    }
+  },
+  {
+    "id": "f9de39d3-953c-4037-ba01-4d12c7a4ed6c",
+    "createdAt": "2026-12-17T15:13:31.412Z",
+    "updatedAt": "2026-12-17T15:13:31.412Z",
+    "status": "queued",
+    "input": {
+      "id": "f9de39d3-953c-4037-ba01-4d12c7a4ed6c",
+      "text": "Just signed up and I'm honestly lost. I connected my workspace but nothing shows up, and I can't tell if I'm supposed to invite my team first or set up a project. Is there a guide somewhere? The welcome email just says 'Get started!' with no steps."
+    },
+    "triage": {
+      "category": "onboarding",
+      "urgency": "medium",
+      "sentiment": "frustrated",
+      "summary": "The user is lost after signing up and connecting their workspace because the welcome email lacks clear setup steps.",
+      "nextStep": "Provide the user with a getting started guide and clarify the initial steps for workspace configuration.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "route_to_queue",
+      "reason": "The user is lost after signing up and connecting their workspace because the welcome email lacks clear setup steps.",
+      "metadata": {
+        "id": "f9de39d3-953c-4037-ba01-4d12c7a4ed6c",
+        "text": "Just signed up and I'm honestly lost. I connected my workspace but nothing shows up, and I can't tell if I'm supposed to invite my team first or set up a project. Is there a guide somewhere? The welcome email just says 'Get started!' with no steps.",
+        "category": "onboarding",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "summary": "The user is lost after signing up and connecting their workspace because the welcome email lacks clear setup steps.",
+        "nextStep": "Provide the user with a getting started guide and clarify the initial steps for workspace configuration.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "route_to_queue",
+      "executedAt": "2026-12-17T15:13:31.411Z",
+      "outputMessage": "Queued in customer-success: The user is lost after signing up and connecting their workspace because the welcome email lacks clear setup steps.",
+      "assignedQueue": "customer-success"
+    }
+  },
+  {
+    "id": "23099ee7-4cab-4e16-a080-13452305d465",
+    "createdAt": "2026-12-17T15:13:41.821Z",
+    "updatedAt": "2026-12-17T15:13:41.821Z",
+    "status": "logged",
+    "input": {
+      "id": "23099ee7-4cab-4e16-a080-13452305d465",
+      "text": "Love the product! It would be amazing if we could set up scheduled weekly summary emails for stakeholders who don't have logins. Right now I screenshot the dashboard every Monday and paste it into Slack, which feels very 2015."
+    },
+    "triage": {
+      "category": "feature_request",
+      "urgency": "low",
+      "sentiment": "positive",
+      "summary": "The user praises the product and requests scheduled weekly summary emails for non-login stakeholders.",
+      "nextStep": "Forward the feature request for scheduled summary emails to the product backlog for review.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "log_feedback",
+      "reason": "The user praises the product and requests scheduled weekly summary emails for non-login stakeholders.",
+      "metadata": {
+        "id": "23099ee7-4cab-4e16-a080-13452305d465",
+        "text": "Love the product! It would be amazing if we could set up scheduled weekly summary emails for stakeholders who don't have logins. Right now I screenshot the dashboard every Monday and paste it into Slack, which feels very 2015.",
+        "category": "feature_request",
+        "urgency": "low",
+        "sentiment": "positive",
+        "summary": "The user praises the product and requests scheduled weekly summary emails for non-login stakeholders.",
+        "nextStep": "Forward the feature request for scheduled summary emails to the product backlog for review.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "log_feedback",
+      "executedAt": "2026-12-17T15:13:41.820Z",
+      "outputMessage": "Logged (feature_request | positive): The user praises the product and requests scheduled weekly summary emails for non-login stakeholders."
+    }
+  },
+  {
+    "id": "1bd2f382-ec80-4ecb-869a-c1810392728b",
+    "createdAt": "2026-12-17T15:13:49.181Z",
+    "updatedAt": "2026-12-17T15:13:49.181Z",
+    "status": "escalated",
+    "input": {
+      "id": "1bd2f382-ec80-4ecb-869a-c1810392728b",
+      "text": "lol ok so UPDATE?? still nothing!!! 😡😡 ticket #48213 \n\n--\nSent from my iPhone\n\n>> On Tue, Mar 4 Support wrote: >> Thanks for reaching out! ... [signature block] CONFIDENTIALITY NOTICE: This email ..."
+    },
+    "triage": {
+      "category": "bug",
+      "urgency": "high",
+      "sentiment": "frustrated",
+      "summary": "The user is expressing extreme frustration and demanding an update on an unresolved support ticket (#48213).",
+      "nextStep": "Escalate ticket #48213 to the support lead for immediate follow-up with the customer.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "escalate_to_human",
+      "reason": "The user is expressing extreme frustration and demanding an update on an unresolved support ticket (#48213).",
+      "metadata": {
+        "id": "1bd2f382-ec80-4ecb-869a-c1810392728b",
+        "text": "lol ok so UPDATE?? still nothing!!! 😡😡 ticket #48213 \n\n--\nSent from my iPhone\n\n>> On Tue, Mar 4 Support wrote: >> Thanks for reaching out! ... [signature block] CONFIDENTIALITY NOTICE: This email ...",
+        "category": "bug",
+        "urgency": "high",
+        "sentiment": "frustrated",
+        "summary": "The user is expressing extreme frustration and demanding an update on an unresolved support ticket (#48213).",
+        "nextStep": "Escalate ticket #48213 to the support lead for immediate follow-up with the customer.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "escalate_to_human",
+      "executedAt": "2026-12-17T15:13:49.180Z",
+      "outputMessage": "URGENT (HIGH | bug): The user is expressing extreme frustration and demanding an update on an unresolved support ticket (#48213).. Recommended next step: Escalate ticket #48213 to the support lead for immediate follow-up with the customer..",
+      "assignedQueue": "human-escalation"
+    }
+  },
+  {
+    "id": "cf860628-3e3d-4b75-bd0a-60b9f5e21789",
+    "createdAt": "2026-12-17T15:13:55.050Z",
+    "updatedAt": "2026-12-17T15:13:55.050Z",
+    "status": "awaiting_clarification",
+    "input": {
+      "id": "cf860628-3e3d-4b75-bd0a-60b9f5e21789",
+      "text": "It doesn't work"
+    },
+    "triage": {
+      "category": "bug",
+      "urgency": "medium",
+      "sentiment": "frustrated",
+      "summary": "The user reported that the product is not working without providing any specific details.",
+      "nextStep": "Reach out to the customer to request more details and error logs about what is not working.",
+      "needsClarification": true
+    },
+    "decision": {
+      "needsClarification": true,
+      "action": "request_clarification",
+      "reason": "The user reported that the product is not working without providing any specific details.",
+      "metadata": {
+        "id": "cf860628-3e3d-4b75-bd0a-60b9f5e21789",
+        "text": "It doesn't work",
+        "category": "bug",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "summary": "The user reported that the product is not working without providing any specific details.",
+        "nextStep": "Reach out to the customer to request more details and error logs about what is not working.",
+        "needsClarification": true
+      }
+    },
+    "execution": {
+      "handler": "request_clarification",
+      "executedAt": "2026-12-17T15:13:55.049Z",
+      "outputMessage": "Paused routing pending customer details for bug report.",
+      "followUpQuestions": [
+        "What exact steps trigger the issue?",
+        "Which browser, OS, or app version are you using?",
+        "Do you see a specific error message or screenshot you can share?"
+      ]
+    }
+  },
+  {
+    "id": "fb-billing-edge-01",
+    "createdAt": "2026-12-17T15:14:01.883Z",
+    "updatedAt": "2026-12-17T15:15:44.021Z",
+    "status": "escalated",
+    "input": {
+      "id": "fb-billing-edge-01",
+      "source": "ticket",
+      "text": "I upgraded from Starter to Pro yesterday and got charged $49 twice on my card (ending 4821), yet my workspace still says 'Free Plan - Upgrade Required' and locked our team out of exports. Fix this today or I'm disputing both charges with my bank."
+    },
+    "triage": {
+      "category": "billing",
+      "urgency": "critical",
+      "sentiment": "frustrated",
+      "summary": "The user was double charged $49 after upgrading to Pro, but their workspace remains locked on the free plan.",
+      "nextStep": "Verify the double charge in the payment gateway, manually provision the Pro plan for the workspace, and issue a refund for the duplicate charge.",
+      "needsClarification": true
+    },
+    "decision": {
+      "needsClarification": true,
+      "action": "escalate_to_human",
+      "reason": "The user was double charged $49 after upgrading to Pro, but their workspace remains locked on the free plan.",
+      "metadata": {
+        "id": "fb-billing-edge-01",
+        "source": "ticket",
+        "text": "I upgraded from Starter to Pro yesterday and got charged $49 twice on my card (ending 4821), yet my workspace still says 'Free Plan - Upgrade Required' and locked our team out of exports. Fix this today or I'm disputing both charges with my bank.",
+        "category": "billing",
+        "urgency": "critical",
+        "sentiment": "frustrated",
+        "summary": "The user was double charged $49 after upgrading to Pro, but their workspace remains locked on the free plan.",
+        "nextStep": "Verify the double charge in the payment gateway, manually provision the Pro plan for the workspace, and issue a refund for the duplicate charge.",
+        "needsClarification": true
+      }
+    },
+    "execution": {
+      "handler": "escalate_to_human",
+      "executedAt": "2026-12-17T15:15:44.019Z",
+      "outputMessage": "URGENT (CRITICAL | billing): The user was double charged $49 after upgrading to Pro, but their workspace remains locked on the free plan.. Recommended next step: Verify the double charge in the payment gateway, manually provision the Pro plan for the workspace, and issue a refund for the duplicate charge.. [INFO GAP: clarify missing details before responding]",
+      "assignedQueue": "human-escalation"
+    }
+  },
+  {
+    "id": "fb-billing-edge-02",
+    "createdAt": "2026-12-17T15:14:10.057Z",
+    "updatedAt": "2026-12-17T15:16:00.865Z",
+    "status": "escalated",
+    "input": {
+      "id": "fb-billing-edge-02",
+      "source": "chat",
+      "text": "why did you guys take money from my account again?? i thought i cancelled"
+    },
+    "triage": {
+      "category": "billing",
+      "urgency": "critical",
+      "sentiment": "frustrated",
+      "summary": "The user is upset about an unexpected charge after believing they cancelled their subscription.",
+      "nextStep": "Review the user's account and cancellation status to investigate the charge and process a refund if applicable.",
+      "needsClarification": true
+    },
+    "decision": {
+      "needsClarification": true,
+      "action": "escalate_to_human",
+      "reason": "The user is upset about an unexpected charge after believing they cancelled their subscription.",
+      "metadata": {
+        "id": "fb-billing-edge-02",
+        "source": "chat",
+        "text": "why did you guys take money from my account again?? i thought i cancelled",
+        "category": "billing",
+        "urgency": "critical",
+        "sentiment": "frustrated",
+        "summary": "The user is upset about an unexpected charge after believing they cancelled their subscription.",
+        "nextStep": "Review the user's account and cancellation status to investigate the charge and process a refund if applicable.",
+        "needsClarification": true
+      }
+    },
+    "execution": {
+      "handler": "escalate_to_human",
+      "executedAt": "2026-12-17T15:16:00.863Z",
+      "outputMessage": "URGENT (CRITICAL | billing): The user is upset about an unexpected charge after believing they cancelled their subscription.. Recommended next step: Review the user's account and cancellation status to investigate the charge and process a refund if applicable.. [INFO GAP: clarify missing details before responding]",
+      "assignedQueue": "human-escalation"
+    }
+  },
+  {
+    "id": "8bad5ce8-f1de-4130-8ec5-4b015bfbd633",
+    "createdAt": "2026-12-17T15:15:24.802Z",
+    "updatedAt": "2026-12-17T15:15:24.802Z",
+    "status": "escalated",
+    "input": {
+      "id": "8bad5ce8-f1de-4130-8ec5-4b015bfbd633",
+      "text": "Every time I try to export my dashboard to CSV it spins for about a minute and then fails with 'Request timed out (504)'. This has happened 5 times today with reports over ~10k rows. We have a board meeting tomorrow and I really need this working."
+    },
+    "triage": {
+      "category": "bug",
+      "urgency": "high",
+      "sentiment": "frustrated",
+      "summary": "User experiences a 504 timeout error when attempting to export dashboards with over 10k rows to CSV.",
+      "nextStep": "Investigate export performance and timeout limits for large datasets to resolve the failure before the user's board meeting.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "escalate_to_human",
+      "reason": "User experiences a 504 timeout error when attempting to export dashboards with over 10k rows to CSV.",
+      "metadata": {
+        "id": "8bad5ce8-f1de-4130-8ec5-4b015bfbd633",
+        "text": "Every time I try to export my dashboard to CSV it spins for about a minute and then fails with 'Request timed out (504)'. This has happened 5 times today with reports over ~10k rows. We have a board meeting tomorrow and I really need this working.",
+        "category": "bug",
+        "urgency": "high",
+        "sentiment": "frustrated",
+        "summary": "User experiences a 504 timeout error when attempting to export dashboards with over 10k rows to CSV.",
+        "nextStep": "Investigate export performance and timeout limits for large datasets to resolve the failure before the user's board meeting.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "escalate_to_human",
+      "executedAt": "2026-12-17T15:15:24.797Z",
+      "outputMessage": "URGENT (HIGH | bug): User experiences a 504 timeout error when attempting to export dashboards with over 10k rows to CSV.. Recommended next step: Investigate export performance and timeout limits for large datasets to resolve the failure before the user's board meeting..",
+      "assignedQueue": "human-escalation"
+    }
+  },
+  {
+    "id": "a18e8b0c-d00d-4bbe-b999-fcae8ae4f10a",
+    "createdAt": "2026-12-17T15:15:26.146Z",
+    "updatedAt": "2026-12-17T15:15:26.146Z",
+    "status": "queued",
+    "input": {
+      "id": "a18e8b0c-d00d-4bbe-b999-fcae8ae4f10a",
+      "text": "Just signed up and I'm honestly lost. I connected my workspace but nothing shows up, and I can't tell if I'm supposed to invite my team first or set up a project. Is there a guide somewhere? The welcome email just says 'Get started!' with no steps."
+    },
+    "triage": {
+      "category": "onboarding",
+      "urgency": "medium",
+      "sentiment": "frustrated",
+      "summary": "The user is struggling to get started after signing up because the welcome email lacks steps and their workspace data isn't showing up.",
+      "nextStep": "Provide the user with onboarding documentation or a getting-started guide and check workspace synchronization.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "route_to_queue",
+      "reason": "The user is struggling to get started after signing up because the welcome email lacks steps and their workspace data isn't showing up.",
+      "metadata": {
+        "id": "a18e8b0c-d00d-4bbe-b999-fcae8ae4f10a",
+        "text": "Just signed up and I'm honestly lost. I connected my workspace but nothing shows up, and I can't tell if I'm supposed to invite my team first or set up a project. Is there a guide somewhere? The welcome email just says 'Get started!' with no steps.",
+        "category": "onboarding",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "summary": "The user is struggling to get started after signing up because the welcome email lacks steps and their workspace data isn't showing up.",
+        "nextStep": "Provide the user with onboarding documentation or a getting-started guide and check workspace synchronization.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "route_to_queue",
+      "executedAt": "2026-12-17T15:15:26.145Z",
+      "outputMessage": "Queued in customer-success: The user is struggling to get started after signing up because the welcome email lacks steps and their workspace data isn't showing up.",
+      "assignedQueue": "customer-success"
+    }
+  },
+  {
+    "id": "c3361c9c-0707-455d-876a-f7f495f4f75e",
+    "createdAt": "2026-12-17T15:15:32.084Z",
+    "updatedAt": "2026-12-17T15:15:32.084Z",
+    "status": "logged",
+    "input": {
+      "id": "c3361c9c-0707-455d-876a-f7f495f4f75e",
+      "text": "Love the product! It would be amazing if we could set up scheduled weekly summary emails for stakeholders who don't have logins. Right now I screenshot the dashboard every Monday and paste it into Slack, which feels very 2015."
+    },
+    "triage": {
+      "category": "feature_request",
+      "urgency": "low",
+      "sentiment": "positive",
+      "summary": "The user loves the product and requests a scheduled weekly summary email feature for stakeholders without logins.",
+      "nextStep": "Forward the request for automated weekly summary emails to the product team for feature consideration.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "log_feedback",
+      "reason": "The user loves the product and requests a scheduled weekly summary email feature for stakeholders without logins.",
+      "metadata": {
+        "id": "c3361c9c-0707-455d-876a-f7f495f4f75e",
+        "text": "Love the product! It would be amazing if we could set up scheduled weekly summary emails for stakeholders who don't have logins. Right now I screenshot the dashboard every Monday and paste it into Slack, which feels very 2015.",
+        "category": "feature_request",
+        "urgency": "low",
+        "sentiment": "positive",
+        "summary": "The user loves the product and requests a scheduled weekly summary email feature for stakeholders without logins.",
+        "nextStep": "Forward the request for automated weekly summary emails to the product team for feature consideration.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "log_feedback",
+      "executedAt": "2026-12-17T15:15:32.082Z",
+      "outputMessage": "Logged (feature_request | positive): The user loves the product and requests a scheduled weekly summary email feature for stakeholders without logins."
+    }
+  },
+  {
+    "id": "590deea0-72f0-4d9d-ba66-24e415a59753",
+    "createdAt": "2026-12-17T15:15:35.448Z",
+    "updatedAt": "2026-12-17T15:15:35.448Z",
+    "status": "escalated",
+    "input": {
+      "id": "590deea0-72f0-4d9d-ba66-24e415a59753",
+      "text": "lol ok so UPDATE?? still nothing!!! 😡😡 ticket #48213 \n\n--\nSent from my iPhone\n\n>> On Tue, Mar 4 Support wrote: >> Thanks for reaching out! ... [signature block] CONFIDENTIALITY NOTICE: This email ..."
+    },
+    "triage": {
+      "category": "bug",
+      "urgency": "high",
+      "sentiment": "frustrated",
+      "summary": "The customer is frustrated and following up on an unresolved support ticket regarding a missing update.",
+      "nextStep": "Review the status of ticket #48213 immediately and provide the customer with a status update.",
+      "needsClarification": false
+    },
+    "decision": {
+      "needsClarification": false,
+      "action": "escalate_to_human",
+      "reason": "The customer is frustrated and following up on an unresolved support ticket regarding a missing update.",
+      "metadata": {
+        "id": "590deea0-72f0-4d9d-ba66-24e415a59753",
+        "text": "lol ok so UPDATE?? still nothing!!! 😡😡 ticket #48213 \n\n--\nSent from my iPhone\n\n>> On Tue, Mar 4 Support wrote: >> Thanks for reaching out! ... [signature block] CONFIDENTIALITY NOTICE: This email ...",
+        "category": "bug",
+        "urgency": "high",
+        "sentiment": "frustrated",
+        "summary": "The customer is frustrated and following up on an unresolved support ticket regarding a missing update.",
+        "nextStep": "Review the status of ticket #48213 immediately and provide the customer with a status update.",
+        "needsClarification": false
+      }
+    },
+    "execution": {
+      "handler": "escalate_to_human",
+      "executedAt": "2026-12-17T15:15:35.447Z",
+      "outputMessage": "URGENT (HIGH | bug): The customer is frustrated and following up on an unresolved support ticket regarding a missing update.. Recommended next step: Review the status of ticket #48213 immediately and provide the customer with a status update..",
+      "assignedQueue": "human-escalation"
+    }
+  },
+  {
+    "id": "04bfcdd5-4316-4d12-ac42-c6eed6c4aabe",
+    "createdAt": "2026-12-17T15:15:43.080Z",
+    "updatedAt": "2026-12-17T15:15:43.080Z",
+    "status": "awaiting_clarification",
+    "input": {
+      "id": "04bfcdd5-4316-4d12-ac42-c6eed6c4aabe",
+      "text": "It doesn't work"
+    },
+    "triage": {
+      "category": "bug",
+      "urgency": "medium",
+      "sentiment": "frustrated",
+      "summary": "The user reported that the product does not work without providing any details.",
+      "nextStep": "Reach out to the user to request more information about what specifically is not working.",
+      "needsClarification": true
+    },
+    "decision": {
+      "needsClarification": true,
+      "action": "request_clarification",
+      "reason": "The user reported that the product does not work without providing any details.",
+      "metadata": {
+        "id": "04bfcdd5-4316-4d12-ac42-c6eed6c4aabe",
+        "text": "It doesn't work",
+        "category": "bug",
+        "urgency": "medium",
+        "sentiment": "frustrated",
+        "summary": "The user reported that the product does not work without providing any details.",
+        "nextStep": "Reach out to the user to request more information about what specifically is not working.",
+        "needsClarification": true
+      }
+    },
+    "execution": {
+      "handler": "request_clarification",
+      "executedAt": "2026-12-17T15:15:43.079Z",
+      "outputMessage": "Paused routing pending customer details for bug report.",
+      "followUpQuestions": [
+        "What exact steps trigger the issue?",
+        "Which browser, OS, or app version are you using?",
+        "Do you see a specific error message or screenshot you can share?"
+      ]
+    }
+  }
+]
