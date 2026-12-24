@@ -8,3 +8,6 @@ export const TRIAGE_PROMPT = `
   - nextStep: One concrete, actionable next step for engineering, support, or product.
   - needsClarification: true if the message is too vague, ambiguous, complaint related to duplicated billing or missing money or missing key context to act on safely (e.g., "it don't work" without details); otherwise false.
 `.trim();
+
+export const GROUNDING_RULE =
+	"If Relevant Context is provided, ground your summary and nextStep in those facts when directly applicable. Do not invent product limits, workarounds, or billing policies that are not supported by the feedback or provided context. If the feedback is vague and lacks actionable detail, still set needsClarification to true even if context is present.";
