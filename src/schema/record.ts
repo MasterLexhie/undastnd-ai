@@ -9,7 +9,6 @@ export const ACTION_STATUS_ENUM = {
 	LOGGED: 'logged',
 }
 
-
 export const TicketStatusEnum = z.enum(ACTION_STATUS_ENUM)
 
 export const ActionExecutionResultSchema = z.object({
@@ -20,6 +19,12 @@ export const ActionExecutionResultSchema = z.object({
 	followUpQuestions: z.array(z.string()).optional()
 });
 
+export const ClarificationMessageSchema = z.object({
+	role: z.enum(["assistant", "user"]),
+	text: z.string().min(1),
+	timestamp: z.iso.datetime(),
+});
+
 export const FeedbackRecordSchema = z.object({
 	id: z.string(),
 	createdAt: z.iso.datetime(),
@@ -28,9 +33,14 @@ export const FeedbackRecordSchema = z.object({
 	input: CustomerFeedbackSignalSchema,
 	triage: TriageSignalSchema,
 	decision: RoutingDecisionSchema,
-	execution: ActionExecutionResultSchema.optional()
+	execution: ActionExecutionResultSchema.optional(),
+	retrievedContextIds: z.array(z.string()).optional(),
+	clarificationHistory: z.array(ClarificationMessageSchema).default([]),
+	turnCount: z.number().int().nonnegative().default(0)
 });
 
 export type TicketStatus = z.infer<typeof TicketStatusEnum>;
 export type ActionExecutionResult = z.infer<typeof ActionExecutionResultSchema>;
+export type ClarificationMessage = z.infer<typeof ClarificationMessageSchema>;
+
 export type FeedbackRecord = z.infer<typeof FeedbackRecordSchema>;

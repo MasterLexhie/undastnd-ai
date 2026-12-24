@@ -1,7 +1,8 @@
 import { z } from "zod";
+import { TriageErrorKind } from "../services/triage";
 
 //ENUMS
-const FeedbackSourceEnum = z.enum(["form", "ticket", "chat", "review", "other"])
+const FeedbackSourceEnum = z.enum(["form", "ticket", "chat", "review", "support_email", "in_app", "chat", "other"])
 const FeedbackCategoryEnum = z.enum(["bug", "feature_request", "billing", "onboarding", "praise", "other"])
 const UrgencyLevelEnum = z.enum(["low", "medium", "high", "critical"])
 const SentimentEnum = z.enum(["frustrated", "neutral", "positive"])
@@ -9,11 +10,9 @@ export const ACTION_ENUM = {
 	ESCALATE_TO_HUMAN: "escalate_to_human",
 	REQUEST_CLARIFICATION: "request_clarification",
 	ROUTE_TO_QUEUE: "route_to_queue",
-	LOG_FEEDBACK: "log_feedback",
+	LOG_FEEDBACK: "log_feedback"
 }
-const RouteActionEnum = z.enum(ACTION_ENUM)
-
-
+const RouteActionEnum = z.enum(ACTION_ENUM);
 
 export const CustomerFeedbackSignalSchema = z.object({
 	id: z.string().optional(),
@@ -49,5 +48,11 @@ export type RouteAction = z.infer<typeof RouteActionEnum>;
 // export type UrgencyLevel = z.infer<typeof UrgencyLevelEnum>;
 // export type Sentiment = z.infer<typeof SentimentEnum>;
 
-export type TriageResult = { ok: true; data: TriageSignal } | { ok: false; error: string };
+export type TriageResult = { ok: true; data: TriageSignal; meta?: { errorKind?: TriageErrorKind } } | {
+	ok: false;
+	error: string;
+	errorKind?: TriageErrorKind;
+	retryable?: boolean;
+	statusCode?: number
+};
 

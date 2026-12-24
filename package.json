@@ -5,7 +5,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "tsx src/index.ts",
+    "dev": "tsx src/pipeline.ts",
+    "demo:rag": "tsx src/examples/compare-rag.ts",
+    "demo:multiturn": "tsx src/examples/demo-multiturn.ts",
+    "eval": "tsx src/eval/run-eval.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

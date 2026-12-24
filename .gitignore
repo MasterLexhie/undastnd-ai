@@ -1,8 +1,23 @@
+# Dependencies
 node_modules/
-dist/
+
+# Environment variables & secrets
 .env
 .env.*
-!.env.example
+#!.env.example
+
+# Build & typecheck output
+dist/
+build/
+*.tsbuildinfo
+
+# Local runtime data & eval scratch files
+tmp/
+data/*.json
 *.log
+
+# OS & editor files
 .DS_Store
-.idea
+Thumbs.db
+.vscode/
+.idea/
